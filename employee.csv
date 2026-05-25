@@ -1,0 +1,13 @@
+Emp_id,name,dept,basic_sal,joining_date,exp,highest_qual,address,email_id,mob_no
+1,John,HR,50000,2010-05-15,12,Masters,New York,john@example.com,1234567890
+2,Anna,IT,60000,2012-08-20,9,PhD,Paris,anna@example.com,2345678901
+3,Peter,Finance,55000,2008-04-10,14,Masters,Berlin,peter@example.com,3456789012
+4,Linda,IT,58000,2011-11-30,11,MBA,London,linda@example.com,4567890123
+5,Mike,HR,52000,2009-09-05,13,Bachelors,Tokyo,mike@example.com,5678901234
+6,Emily,Finance,63000,2013-02-18,8,Masters,Sydney,emily@example.com,6789012345
+7,David,IT,59000,2014-07-25,7,PhD,Toronto,david@example.com,7890123456
+8,Sophie,HR,51000,2015-09-12,6,Bachelors,Dubai,sophie@example.com,8901234567
+9,Tom,IT,54000,2016-03-08,5,Masters,Singapore,tom@example.com,9012345678
+10,Rachel,Finance,57000,2017-06-14,4,MBA,Hong Kong,rachel@example.com,0123456789
+11,Eric,IT,60000,2018-01-02,3,Bachelors,Moscow,eric@example.com,9876543210
+12,Alice,HR,53000,2019-04-20,2,PhD,Stockholm,alice@example.com,8765432109
